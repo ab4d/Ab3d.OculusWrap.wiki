@@ -34,8 +34,6 @@ See below for more info.
 4. Compile the solution. If you do not have Ab3d.DXEngine and Ab3d.PowerToys installed, you will not be able to compile the Ab3d.DXEngine.OculusWrap and Ab3d.DXEngine.OculusWrap.Sample projects. But you can still start the Ab3d.OculusWrap.DemoDX11 project with right clicking on the project and then selecting Debug -> Start new instance.
 5. To try the Ab3d.DXEngine.OculusWrap.Sample, you need to install the Ab3d.DXEngine and Ab3d.PowerToys libraries. This can be done with downloading an evaluation installer from www.ab4d.com/Downloads.aspx. 
 
-![Oculus Rift with DXEngine rendering](http://www.ab4d.com/images/DXEngine/DXEngine-OculusWrap-590.jpg)
-
 ### Projects in the Ab3d.OculusWrap solution
 
 1) Core projects:
