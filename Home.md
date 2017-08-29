@@ -63,12 +63,12 @@ The projects are compiled for .Net 4.0 CP and are using SharpDX 2.6.3 (the lates
 The following screenshot is showing the Ab3d.DXEngine.OculusWrap.Sample. And as you can see from the the window title and Oculus Performance overlay it has no problems with rendering at 90 FPS and still having plently of performance headroom. 
 ![Oculus Rift with Ab3d.DXEngine DirectX 11 rendering](wiki/images/DXEngine-OculusWrap-890.jpg)
 
-Ab3d.DXEngine is a super fast 3D rendering engine that uses DirectX 11 and SharpDX and can be used in .Net Desktop applications.
+[Ab3d.DXEngine](https://www.ab4d.com/DXEngine.aspx) is a super fast 3D rendering engine that uses DirectX 11 and SharpDX and can be used in .Net Desktop applications.
 Ab3d.DXEngine is very easy to use. You can use WPF 3D objects to define the 3D scene, cameras and lights.
 To make working with 3D graphics even easier, the Ab3d.DXEngine also fully support the Ab3d.PowerToys library (see below).
 More information about Ab3d.DXEngine can be read on www.ab4d.com/DXEngine.aspx
 
-Ab3d.PowerToys library is the ultimate helper library for WPF 3D graphics.
+[Ab3d.PowerToys](https://www.ab4d.com/PowerToys.aspx) library is the ultimate helper library for WPF 3D graphics.
 The library contains many helper classes that greatly simply work with 3D graphics.
 It also comes with many samples that can be used to jump-start development.
 More information about the Ab3d.PowerToys library can be read on www.ab4d.com/PowerToys.aspx.
