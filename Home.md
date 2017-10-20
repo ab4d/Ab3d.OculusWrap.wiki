@@ -1,7 +1,7 @@
 # Ab3d.OculusWrap
 .Net wrapper for Oculus Rift SDK.
 
-The current version of Ab3d.OculusWrap is built for Oculus SDK 1.10.1 (2016-12-06).
+The current version of Ab3d.OculusWrap is built for Oculus SDK 1.18.0 (2017-09-14).
 
 The project is based on the OculusWrap library that was created by MortInfinite (https://oculuswrap.codeplex.com/).
 Because the original OculusWrap library was discontinued on April 2016 (with support for Oculus SDK 1.3.2), 
