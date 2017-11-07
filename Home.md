@@ -36,7 +36,7 @@ See below for more info.
 
 ### Projects in the Ab3d.OculusWrap solution
 
-1) Core projects:
+**1) Core projects:**
 
 - **Ab3d.OculusWrap**  
   .Net wrapper for Oculus OVR library (no third-party library required)
@@ -52,7 +52,7 @@ The core projects are based on the OculusWrap library that was created by MortIn
 The projects are compiled for .Net 4.0 CP and are using SharpDX 4.0.1.
 
 
-2) Projects that work with Ab3d.DXEngine and Ab3d.PowerToys libraries:
+**2) Projects that work with Ab3d.DXEngine and Ab3d.PowerToys libraries:**
 
 - **Ab3d.DXEngine.OculusWrap**  
   Defines OculusWrapVirtualRealityProvider that can be used to enable rendering for Oculus Rift.
